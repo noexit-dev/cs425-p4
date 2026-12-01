@@ -55,4 +55,4 @@ frame 15 because it appears in the capture.
 
 ## AI notice
 
-As AI is encouraged in this class, AI was used to implement lab.c, lab.h, main.c, lab-test.c and a large portion of the wireshark analysis.
+As AI is encouraged in this class with no restrictions, AI was used to implement lab.c, lab.h, main.c, lab-test.c and a large portion of the wireshark analysis.
